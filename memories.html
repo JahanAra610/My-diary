@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>خاطرات من 📔</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button onclick="goBack()">⬅️ بازگشت</button>
+  <h2>📔 خاطرات من</h2>
+</header>
+<div id="diaryList"></div>
+<script>
+function goBack() { window.location.href="index.html"; }
+function getDiaries() { return JSON.parse(localStorage.getItem("diaries")||"[]"); }
+function deleteDiary(i){ if(!confirm("مطمئنی؟")) return; const d=getDiaries(); d.splice(i,1); localStorage.setItem("diaries",JSON.stringify(d)); renderDiaries();}
+function editDiary(i){ localStorage.setItem("editIndex",i); window.location.href="index.html";}
+function renderDiaries(){ const d=getDiaries(); const container=document.getElementById("diaryList"); if(!d.length){container.innerHTML="<p>هنوز خاطره‌ای نداری 🐣</p>";return;} container.innerHTML=d.map((di,i)=>`
+<div class="card" style="background:${di.bgColor};color:${di.fontColor};font-family:${di.fontFamily};margin:12px;padding:12px;border-radius:10px;">
+<p>${di.text}</p>
+${di.images?di.images.map(img=>`<img src="${img}" style="width:100%;margin-top:6px;border-radius:8px;">`).join(""):""}
+${di.audio?`<audio controls src="${di.audio}" style="width:100%;margin-top:6px;"></audio>`:""}
+<small>${new Date(di.date).toLocaleString()}</small>
+<div class="actions">
+<button onclick="editDiary(${i})">✏️ ویرایش</button>
+<button onclick="deleteDiary(${i})">🗑️ حذف</button>
+</div>
+</div>`).join(""); }
+renderDiaries();
+</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>ورود به دفتر خاطرات 🌙</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* فقط برای صفحه ورود */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0e6f6;
+      font-family: sans-serif;
+    }
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 300px;
+    }
+    input {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #6a5acd;
+      color: #fff;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #5a4dbf;
+    }
+    .error {
+      color: red;
+      font-size: 0.9em;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>💙 خوش اومدی</h2>
+    <input type="text" id="username" placeholder="نام کاربری">
+    <input type="password" id="password" placeholder="رمز عبور">
+    <button onclick="login()">ورود ✨</button>
+    <div id="error" class="error"></div>
+  </div>
+
+  <script>
+    // اطلاعات تستی (می‌تونی تغییر بدی)
+    const users = [
+      { username: "admin", password: "1234" },
+      { username: "ali", password: "abcd" }
+    ];
+
+    function login() {
+      const username = document.getElementById("username").value.trim();
+      const password = document.getElementById("password").value.trim();
+      const errorDiv = document.getElementById("error");
+
+      // بررسی خالی بودن فیلدها
+      if (!username || !password) {
+        errorDiv.textContent = "لطفاً نام کاربری و رمز عبور را وارد کنید!";
+        return;
+      }
+
+      // بررسی وجود کاربر
+      const user = users.find(u => u.username === username && u.password === password);
+
+      if (user) {
+        errorDiv.textContent = "";
+        // ذخیره نام کاربری در localStorage
+        localStorage.setItem("currentUser", username);
+        // هدایت به صفحه اصلی
+        window.location.href = "index.html";
+      } else {
+        errorDiv.textContent = "نام کاربری یا رمز عبور اشتباه است!";
+      }
+    }
+  </script>
+</body>
+</html>

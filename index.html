@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>دفتر خاطرات کیوت 🌙</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ستاره‌های زنده -->
+<div id="stars"></div>
+
+<div id="app">
+  <header class="topbar">
+    <div class="left-bar">
+      <input id="search" placeholder="🔍 جستجو...">
+      <input type="date" id="calendar">
+    </div>
+    <div class="right-bar">
+  <button id="chooseBgBtn">🎨 تغییر بک‌گراند</button>
+  <button onclick="openMemories()">📔 خاطراتم</button>
+  <a href="music-player/index.html">
+  <button>🎵 موسیقی</button>
+</a>
+
+  <button onclick="logout()">خروج</button>
+</div>
+
+  </header>
+
+  <div class="card small">
+    <textarea id="text" placeholder="امروز چی تو دلت هست؟ 💭"></textarea>
+
+    <div id="editBadge" style="display:none;color:#ffd;margin:6px 0;">
+      ✏️ در حال ویرایش خاطره
+    </div>
+
+    <div class="stickers">
+      <button onclick="addSticker('❤️')">❤️</button>
+      <button onclick="addSticker('🎀')">🎀</button>
+      <button onclick="addSticker('🍀')">🍀</button>
+      <button onclick="addSticker('😭')">😭</button>
+      <button onclick="addSticker('🎧')">🎧</button>
+      <button onclick="addSticker('🐰')">🐰</button>
+      <button onclick="addSticker('✨')">✨</button>
+      <button onclick="addSticker('🌻')">🌻</button>
+      <button onclick="addSticker('😇')">😇</button>
+      <button onclick="addSticker('🌻')">🌻</button>
+      <button onclick="addSticker('⭐️')">⭐️</button>
+    </div>
+
+    <label class="file-label">
+      📷 تصویر یادگاری
+      <input type="file" id="image" accept="image/*" multiple hidden>
+    </label>
+    <div id="imagePreview"></div>
+
+    <button onclick="startRecording()">🎤 ضبط صدا</button>
+    <button onclick="stopRecording()">⏹️ توقف ضبط</button>
+
+    <div class="row">
+      <input type="color" id="bgColorPicker" value="#0d1b2a">
+      <input type="color" id="fontColor" value="#ffffff">
+      <select id="fontFamily">
+        <option value="font-nastaliq">نستعلیق</option>
+        <option value="font-cute">کیوت</option>
+        <option value="font-hand">دست‌نویس</option>
+      </select>
+    </div>
+
+    <button onclick="saveDiary()">ذخیره 💖</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
