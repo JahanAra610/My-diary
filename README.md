@@ -1,7 +1,7 @@
 # My Diary 🌷
 
-![My Diary - Photo 1](README Images/Screenshot (276).png)
-![My Diary - Photo 2](10002468.jpg)
+![My Diary - Photo 1](README%20Images/Screenshot%20%28276%29.png)
+![My Diary - Photo 1](README%20Images/Screenshot%20%28276%29.png)
 ![My Diary - Photo 3](10002469.jpg)
 ![My Diary - Photo 3](10002469.jpg)
 ![My Diary - Photo 3](10002469.jpg)
