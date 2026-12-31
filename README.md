@@ -1,5 +1,8 @@
 # My Diary 🌷
 
+![My Diary - Photo 1](10002467.jpg)
+![My Diary - Photo 2](10002468.jpg)
+![My Diary - Photo 3](10002469.jpg)
 A personal digital diary for writing down thoughts, saving memories, and
 keeping little moments of life in one place. It also includes a built-in
 music player, so you can enjoy your favorite songs while revisiting your
