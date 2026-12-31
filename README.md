@@ -1,10 +1,11 @@
 # My Diary 🌷
 
 ![My Diary - Photo 1](README%20Images/Screenshot%20%28276%29.png)
-![My Diary - Photo 1](README%20Images/Screenshot%20%28276%29.png)
-![My Diary - Photo 3](10002469.jpg)
-![My Diary - Photo 3](10002469.jpg)
-![My Diary - Photo 3](10002469.jpg)
+![My Diary - Photo 2](README%20Images/Screenshot%20%28284%29.png)
+![My Diary - Photo 3](README%20Images/Screenshot%20%28289%29.png)
+![My Diary - Photo 4](README%20Images/Screenshot%20%28291%29.png)
+![My Diary - Photo 5](README%20Images/Screenshot%20%28294%29.png)
+
 A personal digital diary for writing down thoughts, saving memories, and
 keeping little moments of life in one place. It also includes a built-in
 music player, so you can enjoy your favorite songs while revisiting your
